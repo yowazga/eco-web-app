@@ -198,9 +198,3 @@ aromaluce exo web ap/
 - Payment gateway integration
 - Inventory management system
 - Recommendation engine
-
-## License
-This project is part of the AromaLuxe e-commerce platform development.
-
-## Support
-For technical support or questions, please refer to the individual component README files or contact the development team.
